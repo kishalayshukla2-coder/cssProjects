@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        #top{
+            background-color: #F56C14;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: aliceblue;
+            height: 35px;
+            width: 100%;
+        }
+        #navigation{
+            height: 80px;
+            width: 100%;
+            background-color: #030712;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        
+        #logo{
+            height: 50px;
+        }
+        #nav2{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: rgb(252, 252, 252);
+            width: 40%;
+        }
+        #nav3{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: beige;
+            width: 200px;
+        }
+        .icon{
+            height: 20px;
+        }
+        
+        #hero{
+            padding-top: 80px;
+            width: 100vw;
+            /* height: 100vh; */
+            background: linear-gradient(to bottom right, #101828, #47190A);
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        #left{
+            display: flex;
+            flex-direction: column;
+            margin-left: 100px;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 50px;
+            width: 40vw;
+        }
+        #oran{
+            height: 35px;
+            width: 220px;
+            border-radius: 15px;
+            background-color: #f56a1415;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+        #thunder{
+            height: 30px;
+        }
+        #pera{
+            color: #F56C14;
+            font-weight: 400;
+            font-size: large;
+        }
+        #heading{
+            height: inherit;
+            display: flex;
+            flex-direction: column;
+            
+        }
+        #heading1{
+            font-size: 70px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-weight: 400;
+            color: rgb(247, 246, 246);
+        }
+        #heading2{
+            font-size: 70px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-weight: 400;
+            color:#e17f42;
+        }
+        #mainpera{
+            font-size: 28px;
+            color: rgba(220, 220, 220, 0.59);
+        }
+        #button{
+            display: flex;
+            gap: 30px;
+
+        }
+        #button1{
+            height: 60px;
+            width: 180px;
+            background-color: #F56C14;
+            color: white;
+            font-size: large;
+            font-weight:600;
+            border: 2px solid #F56C14;
+            border-radius: 30px;
+        }
+        #button2{
+            height: 60px;
+            width: 250px;
+            background-color: transparent;
+            color: white;
+            font-size: large;
+            font-weight:600;
+            border: 2px solid gray;
+            border-radius: 30px;
+        }
+        #line{
+            width: 100%;
+            height: 1px;
+            background-color: rgba(128, 128, 128, 0.559);
+        }
+        #down{
+            display: flex;
+            height: 10vh;
+            width: 100%;
+            gap: 30px;
+        }
+        .one>h2{
+            font-size: xx-large;
+            font-weight: 800;
+            color: white;
+            padding-bottom: 10px;
+
+        }
+        .one p{
+            color: rgba(240, 248, 255, 0.734);
+        }
+        #happy{
+            color: rgba(240, 248, 255, 0.734);
+        }
+        #star{
+            height: 20px;
+        }
+        #rating{
+            display: flex;
+            align-items: center;
+        }
+        .line1{
+            width: 1px;
+            height: 100%;
+            background-color: rgba(128, 128, 128, 0.559);
+        }
+
+        #right{
+            position: relative;
+            padding-left: 60px;
+        }
+        #right>img{
+            height: 400px;
+            transform: rotate(-10deg);
+            position: relative;
+            top: -20px;
+        }
+        .same{
+            height: 60px;
+            width: 200px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(30px);
+
+            z-index: 2;
+            position: absolute;
+            padding: 5px 10px;
+            border-radius: 20px;
+
+        }
+        .same h3{
+            color: white;
+            font-size: 25px;
+            padding-bottom: 10px;
+            
+        }
+        .same p{
+            color: rgba(128, 128, 128, 0.705);
+        }
+        #rone{
+            top: 100px;
+            left: -100px;
+        }
+        #rtwo{
+            bottom: 120px;
+            right: -100px;
+        }
+
+        #rthree{
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: #F56C14;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;position: absolute;
+            top: -30px;
+            right: 30px;
+        }
+        #big1{
+            font-size: 25px;
+            font-weight: 700;
+            
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div id="top"><p>Free shipping on orders over $75 | Use code <b>STRIDE20</b> for 20% off your first order</p></div>
+    <nav>
+        <div id="navigation">
+            <div id="nav1">
+                <img id="logo" src="Screenshot 2026-10-07 131054.png" alt="logo">
+            </div>
+            <div id="nav2">
+                <p clas="page">Shop</p>
+                <p clas="page">Categories</p>
+                <p clas="page">New Arrivals</p>
+                <p clas="page">Sales</p>
+                <p clas="page">About</p>
+            </div>
+            <div id="nav3">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M14.9536 14.9458L21 21M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="#575D6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+                <svg class="icon" fill="#575D6A" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>brightness</title> <path d="M0 16q0 0.832 0.576 1.44t1.44 0.576h1.984q0.832 0 1.408-0.576t0.608-1.44-0.608-1.408-1.408-0.576h-1.984q-0.832 0-1.44 0.576t-0.576 1.408zM4.096 25.888q0 0.832 0.608 1.44t1.408 0.576 1.408-0.576l1.408-1.408q0.608-0.608 0.608-1.408t-0.608-1.408-1.408-0.608-1.408 0.608l-1.408 1.408q-0.608 0.576-0.608 1.376zM4.096 6.112q0 0.832 0.608 1.408l1.408 1.408q0.576 0.576 1.408 0.576t1.408-0.576 0.608-1.408-0.608-1.408l-1.408-1.408q-0.576-0.608-1.408-0.608t-1.408 0.608-0.608 1.408zM8 16q0 3.328 2.336 5.664t5.664 2.336 5.664-2.336 2.336-5.664-2.336-5.632-5.664-2.368-5.664 2.368-2.336 5.632zM12 16q0-1.632 1.184-2.816t2.816-1.184 2.816 1.184 1.184 2.816-1.184 2.848-2.816 1.152-2.816-1.152-1.184-2.848zM14.016 28v2.016q0 0.832 0.576 1.408t1.408 0.576 1.408-0.576 0.608-1.408v-2.016q0-0.832-0.608-1.408t-1.408-0.576-1.408 0.576-0.576 1.408zM14.016 4q0 0.832 0.576 1.44t1.408 0.576 1.408-0.576 0.608-1.44v-1.984q0-0.832-0.608-1.408t-1.408-0.608-1.408 0.608-0.576 1.408v1.984zM22.496 24.512q0 0.8 0.576 1.408l1.408 1.408q0.576 0.576 1.408 0.576t1.44-0.576 0.576-1.44-0.576-1.376l-1.408-1.408q-0.608-0.608-1.44-0.608t-1.408 0.608-0.576 1.408zM22.496 7.52q0 0.832 0.576 1.408t1.408 0.576 1.44-0.576l1.408-1.408q0.576-0.576 0.576-1.408t-0.576-1.408-1.44-0.608-1.408 0.608l-1.408 1.408q-0.576 0.576-0.576 1.408zM26.016 16q0 0.832 0.576 1.44t1.408 0.576h2.016q0.8 0 1.408-0.576t0.576-1.44-0.576-1.408-1.408-0.576h-2.016q-0.832 0-1.408 0.576t-0.576 1.408z"></path> </g></svg>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill-rule="evenodd" clip-rule="evenodd" d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C11.6882 19.8811 11.7699 19.9532 11.8652 19.9815C11.9483 20.0062 12.0393 20.0062 12.1225 19.9815C12.2178 19.9532 12.2994 19.8811 12.4628 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z" stroke="#575D6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M9 11V6C9 4.34315 10.3431 3 12 3C13.6569 3 15 4.34315 15 6V10.9673M10.4 21H13.6C15.8402 21 16.9603 21 17.816 20.564C18.5686 20.1805 19.1805 19.5686 19.564 18.816C20 17.9603 20 16.8402 20 14.6V12.2C20 11.0799 20 10.5198 19.782 10.092C19.5903 9.71569 19.2843 9.40973 18.908 9.21799C18.4802 9 17.9201 9 16.8 9H7.2C6.0799 9 5.51984 9 5.09202 9.21799C4.71569 9.40973 4.40973 9.71569 4.21799 10.092C4 10.5198 4 11.0799 4 12.2V14.6C4 16.8402 4 17.9603 4.43597 18.816C4.81947 19.5686 5.43139 20.1805 6.18404 20.564C7.03968 21 8.15979 21 10.4 21Z" stroke="#575D6A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>  
+            </div>
+        </div>
+    </nav>
+    <div id="hero">
+        <div id="left">
+            <div id="oran">
+                <div ><svg id="thunder" viewBox="0 -0.5 25 25" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill-rule="evenodd" clip-rule="evenodd" d="M11.9 5L7.5 13.615H13V19L18.5 9.308H13L11.9 5Z" stroke="#f56200" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></div>
+                <p id="pera">New Collection 2032</p>
+            </div>
+            <div id="heading">
+            <h1 id="heading1">Step Into</h1>
+            <h1 id="heading2">Your Best</h1></div>
+
+            <p id="mainpera">Premium footwear for every step of your journey. From athletic performance to everyday comfort.</p>
+            
+            <div id="button">
+                <button id="button1">Shop Now</button>
+                <button id="button2">Browse Categories</button>
+            </div>
+            <div id="line"></div>
+            <div id="down">
+                <div class="one">
+                    <h2>50K+</h2>
+                    <p>Happy Customer</p>
+                </div>
+                <div class="line1"></div>
+                <div class="one">
+                    <h2>50K+</h2>
+                    <p>Happy Customer</p>
+                </div>
+                <div class="line1"></div>
+                <div class="one">
+                    <div class="one" id="rating"><h2>4.9</h2><svg id="star" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M9.00001 0H7.00001L5.51292 4.57681L0.700554 4.57682L0.0825195 6.47893L3.97581 9.30756L2.48873 13.8843L4.10677 15.0599L8.00002 12.2313L11.8933 15.0599L13.5113 13.8843L12.0242 9.30754L15.9175 6.47892L15.2994 4.57681L10.4871 4.57681L9.00001 0Z" fill="#ecbc36"></path> </g></svg></div>
+                    <p id="happy">Happy Customer</p>
+                </div>
+                
+            </div>
+        </div>
+        <div id="right">
+            <img src="shoes.jpg" alt="">
+            <div class="same"  id="rone">
+                <div id="r1"></div>
+                <div id="r2">
+                    <h3>Free Shipping</h3>
+                    <p>Orders over 200$ </p>
+                </div>
+            </div>
+            <div class="same" id="rtwo">
+                <div id="r3"></div>
+                <div id="r4"><h3>Easy Return</h3>
+                <p>60 Days Rturn guarantee</p></div>
+            </div>
+            <div id="rthree"><p>UP TO </p>
+                <p id="big1">40%</p>
+                <p> OFF</p></div>
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url(https://images01.nicepage.com/c461c07a441a5d220e8feb1a/debfda51642d51dc863e3732/gfgfg.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        #outer{
+            height: 100vh;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        #inner1{
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            height: 200px;
+            width: 500px;
+        }
+        .button{
+            height: 60px;
+            width: 200px;
+            border-radius: 30px;
+            background-color: white;
+            font-size: larger;
+            font-weight: 700;
+            color: black;
+            border: 2px solid whitesmoke;
+        }
+        .button:hover{
+            background-color: orange;
+            color: whitesmoke;
+            cursor: pointer;
+        }
+        .button2{
+            height: 60px;
+            width: 200px;
+            border-radius: 30px;
+            background: transparent;
+            font-size: larger;
+            font-weight: 700;
+            color: whitesmoke;
+            border: 2px solid whitesmoke;
+        }
+        .button2:hover{
+            background-color: white;
+            color: black;
+            cursor: pointer;
+        }
+        #inner2{
+            display: flex;
+            height: 500px;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            
+        }
+        .box{
+            width: 300px;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #F0F0F0;
+            border-radius: 30px;
+            box-shadow: 5px 7px 10px rgb(17, 14, 14);
+
+        }
+        .box:hover{
+            transform: translateY(-12px);
+        }
+        .box img{
+            width: 280px;
+
+        }
+        h2{
+            font-size: xx-large;
+        }
+        h1{
+            font-size: 60px;
+            font-weight: 800;
+            color: whitesmoke;
+        }
+        #para{
+            width: 50%;
+            font-size: x-large;
+            color: whitesmoke;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <h1>Design Services</h1>
+        <div id="para"><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium laborum rem tempora similique maxime ex? Dolorum officiis laudantium ullam, officia libero pariatur eius at inventore rem et ea minima est!</p></div>
+        <div id="inner1">
+            <button class="button" type="submit">About Us</button>
+            <button class="button2">Our Work</button>
+        </div>
+        <div id="inner2">
+            <div class="box">
+                <img src="box1.png" alt="">
+                <h2>Simple</h2>
+            </div>
+            <div class="box">
+                <img src="boxs2.png" alt="">
+                <h2>No coding</h2>
+            </div>
+            <div class="box">
+                <img src="box3.png" alt="">
+                <h2>500+ Sites</h2>
+            </div>
+            <div class="box">
+                <img src="box4.png" alt="">
+                <h2>Gifts</h2>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

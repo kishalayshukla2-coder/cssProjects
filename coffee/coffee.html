@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #35060E;
+        }
+        .nav-containt{
+            height: 50px;
+            display: flex;
+            align-items: center;
+            padding-left: 60px;
+            padding-right: 60px;
+            width: 100vw;
+
+
+        }
+        .left{
+            font-family: "Miniver", cursive;
+            font-weight: 900;
+            color: bisque;
+            font-size: xx-large;
+            width: 40%;
+        }
+        .right{
+            display: flex;
+            gap: 90px;
+        }
+        .right a{
+            color: bisque;
+            font-size: x-large;
+            text-decoration: none;
+        }
+        a:hover{
+            color: rgb(197, 147, 22);
+            text-decoration: underline;
+        }
+
+        .hero-container{
+            display: flex;
+            height: 90vh;
+            width: 90vw;
+            margin: 0px 60px 0px 60px;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .hero-left{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            width: 50%;
+            text-align: left;
+        }
+        h1{
+            color: rgb(255, 140, 0);
+            font-family: "Miniver", cursive;
+            
+        }
+        h2{
+            color: azure;
+            font-size: xx-large;
+            font-weight: 400;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+        }
+        p{
+            font-size: x-large ;
+            color: gainsboro;
+        }
+
+        button{
+            height: 50px;
+            background-color: rgb(202, 132, 3);
+            width: 200px;
+            border-radius: 20px;
+            font-size: larger;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .bttn{
+            display: flex;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .herp-right{
+            width: 50%;
+        }
+        img{
+            height: 400px
+        }
+        button:hover{
+            background-color: rgb(177, 73, 3);
+            box-shadow: 0 10px 10px  rgb(20, 18, 18);
+            transform: scale(1.2);
+        }
+       
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-containt">
+                <div class="left">☕ Coffee</div>
+                <div class="right">
+                    <a href="">Home</a>
+                    <a href="">About</a>
+                    <a href="">Menu</a>
+                    <a href="">Testimonials</a>
+                    <a href="">Contact Us</a>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <h1>Best Coffee</h1>
+                <h2>Make tour day great with our special coffr!</h2>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deleniti quae et, itaque voluptatibus aliquid quos optio culpa magnam vero libero.</p>
+
+                <div class="bttn">
+                    <button type="submit">Order Now</button>
+                    <button type="submit">Contact Us</button>
+                </div>
+            </div>
+            <div class="hero-right">
+                <img src="coffee.jpeg" alt="coffee" class="main-img">
+            </div>
+        </div>
+    </main>
+</body>
+</html>

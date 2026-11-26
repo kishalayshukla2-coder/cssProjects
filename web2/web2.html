@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url(internet.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        #outer{
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            width: 100vw;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        #small{
+            color: #4327f9;
+            font-size: large;
+            font-weight: 400;
+
+        }
+        #heading{
+            width: 500px;
+            height: 150px;
+            text-align: center;
+            padding-bottom: 30px;
+            font-size: 25px;
+            color: whitesmoke;
+        }
+        #para{
+            font-size: 24px;
+            font-weight: 500;
+            color: whitesmoke;
+            width: 1000px;
+            text-align: center;
+        }
+
+        #inner1{
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: top;
+            gap: 30px;
+        }
+        #btn1{
+            height: 60px;
+            width: 200px;
+            background-color: #6583E6;
+            color: whitesmoke;
+            font-size: larger;
+            font-weight: 500;
+            border-radius: 10px;
+            border: 3px solid #6583E6;
+
+        }
+        #btn2{
+            height: 60px;
+            width: 200px;
+            background: transparent;
+            color: whitesmoke;
+            font-size: larger;
+            font-weight: 500;
+            border-radius: 10px;
+            border: 3px solid whitesmoke;
+
+        }
+        
+
+
+        #inner2{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 300px;
+            width: 90%;
+            gap: 30px;
+        }
+        .box{
+            background-color: white;
+            width: 20%;
+            height: 80%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: left;
+            padding: 40px;
+            gap: 10PX;
+            
+        }
+        #icon-box1{
+            background-color: #FFDBCF;
+            height: 80px;
+            width: 70px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #icon-box2{
+            background-color: #BAEBAB;
+            height: 80px;
+            width: 70px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box1{
+            background-color: #6583E6;
+            width: 20%;
+            height: 80%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: left;
+            padding: 40px;
+            color: white;
+            gap: 10px;
+        }
+        #icon-box3{
+            background-color: white;
+            height: 80px;
+            width: 70px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .icon{
+            height: 40px;
+            width: 35px;
+            
+        }
+        .line{
+            height: 4px;
+            width: 60px;
+            background-color: brown;
+        }
+        .para1{
+            color: gray;
+            font-size: larger;
+        }
+        #pa{
+            font-size: larger;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div id="small">Wellcome</div>
+        <div id="heading"><h1>Selling on the internet like a pro</h1></div>
+        <div id="para"><p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Earum ipsum laudantium illo incidunt dolorem quaerat ut deleniti consequatur aspernatur tempora!</p></div>
+        <div id="inner1">
+            <button id="btn1">Get Quote Now</button>
+            <button id="btn2">Learn More</button>
+        </div>
+        <div id="inner2">
+            <div class="box">
+                <div id="icon-box1">
+                    <svg class="icon" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg" aria-labelledby="sadFaceIconTitle" stroke="#0a0000" stroke-width="1.08" stroke-linecap="round" stroke-linejoin="round" fill="none" color="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title id="sadFaceIconTitle">sad Face</title> <line stroke-linecap="round" x1="9" y1="9" x2="9" y2="9"></line> <line stroke-linecap="round" x1="15" y1="9" x2="15" y2="9"></line> <path d="M8,16 C9.33333333,15.3333333 10.6656028,15.0003822 11.9968085,15.0011466 C13.3322695,15.0003822 14.6666667,15.3333333 16,16"></path> <circle cx="12" cy="12" r="10"></circle> </g></svg>
+                </div>
+                <h2>trainig couarse</h2>
+                <div class="line"></div>
+                <p class="para1">Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div class="box">
+                <div id="icon-box2">
+                    <svg class="icon" viewBox="0 -0.5 25 25" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M5.03033 11.4697C4.73744 11.1768 4.26256 11.1768 3.96967 11.4697C3.67678 11.7626 3.67678 12.2374 3.96967 12.5303L5.03033 11.4697ZM8.5 16L7.96967 16.5303C8.26256 16.8232 8.73744 16.8232 9.03033 16.5303L8.5 16ZM17.0303 8.53033C17.3232 8.23744 17.3232 7.76256 17.0303 7.46967C16.7374 7.17678 16.2626 7.17678 15.9697 7.46967L17.0303 8.53033ZM9.03033 11.4697C8.73744 11.1768 8.26256 11.1768 7.96967 11.4697C7.67678 11.7626 7.67678 12.2374 7.96967 12.5303L9.03033 11.4697ZM12.5 16L11.9697 16.5303C12.2626 16.8232 12.7374 16.8232 13.0303 16.5303L12.5 16ZM21.0303 8.53033C21.3232 8.23744 21.3232 7.76256 21.0303 7.46967C20.7374 7.17678 20.2626 7.17678 19.9697 7.46967L21.0303 8.53033ZM3.96967 12.5303L7.96967 16.5303L9.03033 15.4697L5.03033 11.4697L3.96967 12.5303ZM9.03033 16.5303L17.0303 8.53033L15.9697 7.46967L7.96967 15.4697L9.03033 16.5303ZM7.96967 12.5303L11.9697 16.5303L13.0303 15.4697L9.03033 11.4697L7.96967 12.5303ZM13.0303 16.5303L21.0303 8.53033L19.9697 7.46967L11.9697 15.4697L13.0303 16.5303Z" fill="#37cd5d"></path> </g></svg>
+                </div>
+                <h2>2,769 Online Courses</h2>
+                <div class="line"></div>
+                <p class="para1">Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div class="box1">
+                <div id="icon-box3">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path opacity="0.5" d="M10 20H14C14.6595 20 15.2613 20 15.8118 19.9937L15.409 19.591C14.5303 18.7123 14.5303 17.2877 15.409 16.409C15.7847 16.0334 16.2601 15.8183 16.75 15.7638V14C16.75 12.7574 17.7574 11.75 19 11.75C20.2426 11.75 21.25 12.7574 21.25 14V15.7638C21.4739 15.7887 21.6947 15.8471 21.9044 15.9391C22 14.9172 22 13.636 22 12C22 11.5581 22 10.392 21.9981 10H2.00189C2 10.392 2 11.5581 2 12C2 15.7712 2 17.6569 3.17157 18.8284C4.34315 20 6.22876 20 10 20Z" fill="#6583e6"></path> <path fill-rule="evenodd" clip-rule="evenodd" d="M18.4697 20.5303C18.7626 20.8232 19.2374 20.8232 19.5303 20.5303L21.5303 18.5303C21.8232 18.2374 21.8232 17.7626 21.5303 17.4697C21.2374 17.1768 20.7626 17.1768 20.4697 17.4697L19.75 18.1893V14C19.75 13.5858 19.4142 13.25 19 13.25C18.5858 13.25 18.25 13.5858 18.25 14V18.1893L17.5303 17.4697C17.2374 17.1768 16.7626 17.1768 16.4697 17.4697C16.1768 17.7626 16.1768 18.2374 16.4697 18.5303L18.4697 20.5303Z" fill="#6583e6"></path> <path d="M12.5 15.25C12.0858 15.25 11.75 15.5858 11.75 16C11.75 16.4142 12.0858 16.75 12.5 16.75H14C14.4142 16.75 14.75 16.4142 14.75 16C14.75 15.5858 14.4142 15.25 14 15.25H12.5Z" fill="#6583e6"></path> <path d="M6 15.25C5.58579 15.25 5.25 15.5858 5.25 16C5.25 16.4142 5.58579 16.75 6 16.75H10C10.4142 16.75 10.75 16.4142 10.75 16C10.75 15.5858 10.4142 15.25 10 15.25H6Z" fill="#6583e6"></path> <path d="M9.99484 4H14.0052C17.7861 4 19.6766 4 20.8512 5.11578C21.6969 5.91916 21.9337 7.07507 22 9V10H2V9C2.0663 7.07507 2.3031 5.91916 3.14881 5.11578C4.3234 4 6.21388 4 9.99484 4Z" fill="#6583e6"></path> </g></svg>
+                </div>
+                <h2>trainig couarse</h2>
+                <div class="line"></div>
+                <p id="pa">Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
